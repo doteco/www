@@ -46,31 +46,3 @@ og-height: 630
     </div>
 	</div>
 </div>
-
-<script>
-	function search() {
-		const registrar = 'namecheap'
-		try {
-			track('JVGELPUR')
-			var url = new URL('/search/', window.location)
-			url.searchParams.append('domain', document.querySelector('.domain-search').value)
-			url.searchParams.append('registrar', registrar)
-			window.location = url.href
-		} catch (e) {
-			window.location = '/search/?registrar=' + registrar + '&domain=' + encodeURI(document.querySelector('.domain-search').value)
-		}
-		return false
-	}
-
-	document.querySelector('.btn-search').addEventListener('click', function (e) {
-		e.preventDefault()
-		return search()
-	})
-
-	document.querySelector('.domain-search').addEventListener('keydown', function (e) {
-		if (e.keyCode === 13) {
-			e.preventDefault()
-			return search()
-		}
-	})
-</script>
