@@ -21,7 +21,7 @@
 <script>
 	function search() {
 		try {
-      track('JVGELPUR')
+      trackEvent('enter_domain_search')
 
 			var url = new URL('/search/', window.location)
 			url.searchParams.append('domain', document.querySelector('.domain-search').value)

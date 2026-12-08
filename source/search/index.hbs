@@ -104,7 +104,7 @@ exclude: true
   	domainSearch({
       searchUrl: '{{ searchUrl }}',
       onSearch: function (domain) {
-        track('91VRRSWF')
+        trackEvent('domain_search')
   		},
   		onFilter: function (filters) {
         trackEvent('filter_apply')
@@ -140,13 +140,6 @@ exclude: true
           return event.preventDefault()
         }
         form.action="{{ makeOfferForm }}"
-      })
-    }
-
-    const promo = document.querySelector('.registrars-promo > summary')
-    if (promo) {
-      promo.addEventListener('click', function () {
-        track('PXZGNB4F')
       })
     }
   })

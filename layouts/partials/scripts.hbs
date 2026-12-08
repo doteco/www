@@ -23,12 +23,6 @@
 		}
 	}
 
-  function track(eventId) {
-    if (typeof fathom === 'object') {
-      fathom.trackGoal(eventId)
-    }
-  }
-
   function trackEvent(eventId) {
     if (typeof fathom === 'object') {
       fathom.trackEvent(eventId)

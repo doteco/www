@@ -22,7 +22,7 @@
 	function search() {
 		const registrar = '{{ registrar }}'
 		try {
-			track('JVGELPUR')
+			trackEvent('enter_domain_searchname')
 			var url = new URL('/search/', window.location)
 			url.searchParams.append('domain', document.querySelector('.domain-search').value)
 			url.searchParams.append('registrar', registrar)
